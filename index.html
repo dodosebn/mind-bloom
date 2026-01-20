@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindBloom | Mental Health Education for Young Hearts</title>
+  <meta name="description" content="A gentle companion for young minds navigating emotions. Learn about mental health, emotional intelligence, and find comfort through our diary-inspired resources.">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <a href="#" class="logo">
+        <span class="logo-icon">🌱</span>
+        <span class="logo-text">MindBloom</span>
+      </a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#challenges">Challenges</a>
+        <a href="#emotions">Emotions</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="hero-date">Dear Friend,</p>
+        <h1>Welcome to Your Safe Space</h1>
+        <p class="hero-description">
+          A gentle companion for young hearts learning to understand their feelings. 
+          Here, every emotion is valid, every thought matters, and you're never alone.
+        </p>
+        <div class="hero-buttons">
+          <a href="#emotions" class="btn btn-primary">Explore Emotions</a>
+          <a href="#about" class="btn btn-secondary">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container">
+      <h2 class="section-title">Why Mental Health Matters</h2>
+      <p class="section-subtitle">Understanding our minds helps us grow stronger together</p>
+      
+      <div class="about-grid">
+        <div class="about-card">
+          <span class="about-icon">💡</span>
+          <h3>Early Awareness</h3>
+          <p>Learning about mental health early helps young minds develop healthy coping skills and emotional resilience for life's challenges.</p>
+        </div>
+        <div class="about-card">
+          <span class="about-icon">💝</span>
+          <h3>Emotional Intelligence</h3>
+          <p>Understanding and managing emotions helps build stronger relationships and leads to better decision-making in everyday life.</p>
+        </div>
+        <div class="about-card">
+          <span class="about-icon">💬</span>
+          <h3>Open Communication</h3>
+          <p>Creating safe spaces for honest conversations reduces stigma and helps everyone feel supported in their mental health journey.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="challenges" class="challenges">
+    <div class="container">
+      <h2 class="section-title">Understanding Mental Health Challenges</h2>
+      <p class="section-subtitle">Knowledge helps us support ourselves and others</p>
+      
+      <div class="challenges-grid">
+        <div class="challenge-card anxiety">
+          <div class="challenge-header">
+            <span class="challenge-icon">🌊</span>
+            <h3>Anxiety</h3>
+          </div>
+          <p>Anxiety can feel like waves of worry that won't calm down. It's your mind trying to protect you, but sometimes it works too hard.</p>
+          <div class="challenge-note">
+            <p><em>"Remember: It's okay to feel anxious. Take deep breaths, ground yourself, and know that this feeling will pass."</em></p>
+          </div>
+        </div>
+        
+        <div class="challenge-card depression">
+          <div class="challenge-header">
+            <span class="challenge-icon">🌧️</span>
+            <h3>Depression</h3>
+          </div>
+          <p>Depression can make everything feel gray and heavy. It's not just sadness—it affects how we think, feel, and go through each day.</p>
+          <div class="challenge-note">
+            <p><em>"You are not alone in this. Even on the darkest days, there is hope. Reaching out is a sign of strength."</em></p>
+          </div>
+        </div>
+        
+        <div class="challenge-card autism">
+          <div class="challenge-header">
+            <span class="challenge-icon">🧩</span>
+            <h3>Autism Spectrum</h3>
+          </div>
+          <p>Autism means experiencing the world differently—not wrong, just different. It brings unique perspectives and ways of connecting.</p>
+          <div class="challenge-note">
+            <p><em>"Your unique way of seeing the world is a gift. Embrace your differences—they make you beautifully you."</em></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="emotions" class="emotions">
+    <div class="container">
+      <h2 class="section-title">Emotion Diary</h2>
+      <p class="section-subtitle">Click on an emotion to read a comforting diary entry</p>
+      
+      <div class="emotions-grid">
+        <div class="emotion-card" data-emotion="sadness">
+          <span class="emotion-icon">😢</span>
+          <h3>Sadness</h3>
+          <p>When tears need to flow</p>
+        </div>
+        
+        <div class="emotion-card" data-emotion="tiredness">
+          <span class="emotion-icon">😴</span>
+          <h3>Tiredness</h3>
+          <p>When rest calls your name</p>
+        </div>
+        
+        <div class="emotion-card" data-emotion="anger">
+          <span class="emotion-icon">😤</span>
+          <h3>Anger</h3>
+          <p>When fire burns inside</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="diary-modal" class="modal">
+    <div class="modal-content diary-page">
+      <button class="modal-close">&times;</button>
+      <div class="diary-header">
+        <span id="diary-date"></span>
+      </div>
+      <h3 id="diary-title"></h3>
+      <div id="diary-content"></div>
+      <p id="diary-closing"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-icon">🌱</span>
+          <span class="logo-text">MindBloom</span>
+          <p>A safe space for young hearts to explore emotions and grow.</p>
+        </div>
+        <div class="footer-help">
+          <h4>Need Help Now?</h4>
+          <p>If you're in crisis, please reach out:</p>
+          <p><strong>Crisis Text Line:</strong> Text HOME to 741741</p>
+          <p><strong>National Suicide Prevention:</strong> 988</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Made with 💚 for young hearts everywhere <br /> by 
+          <a style="color: yellow;" href="https://orji-dominion.vercel.app/">DOMINION</a> </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
